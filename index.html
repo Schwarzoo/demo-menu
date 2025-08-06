@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Menu Professionale Cin Cin</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fafafa;
+      margin: 0;
+      padding: 30px;
+      color: #333;
+    }
+
+    h1, h2 {
+      text-align: center;
+      color: #2c3e50;
+    }
+
+    .section-title {
+      margin-top: 50px;
+      font-size: 26px;
+      border-bottom: 2px solid #2c3e50;
+      padding-bottom: 5px;
+      text-transform: uppercase;
+    }
+
+    .accordion {
+      background-color: #ffffff;
+      color: #2c3e50;
+      cursor: pointer;
+      padding: 18px;
+      width: 100%;
+      border: none;
+      text-align: left;
+      outline: none;
+      font-size: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #ddd;
+      transition: background-color 0.3s ease;
+    }
+
+    .accordion:hover {
+      background-color: #f1f1f1;
+    }
+
+    .arrow {
+      transition: transform 0.3s ease;
+    }
+
+    .accordion.active .arrow {
+      transform: rotate(180deg);
+    }
+
+    .panel {
+      padding: 0 20px 20px;
+      display: none;
+      background-color: #f9f9f9;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .menu-item {
+      margin: 15px 0;
+    }
+
+    .item-title {
+      font-weight: bold;
+      font-size: 18px;
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+  <h1>Menu Cin Cin Trento</h1>
+
+  <h2 class="section-title">🍸 Drinks</h2>
+
+  <button class="accordion">Signature <span class="arrow">▼</span></button>
+  <div class="panel">
+    <div class="menu-item"><div class="item-title">Cocco di Rassel <span class="item-price">€10,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Parrot Sling <span class="item-price">€10,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Sera d’Estate <span class="item-price">€10,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Berrytass <span class="item-price">€10,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Bacio Amaro <span class="item-price">€9,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Cin Cin Club <span class="item-price">€10,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Experience <span class="item-price">€10,00</span></div></div>
+  </div>
+
+  <button class="accordion">Classici <span class="arrow">▼</span></button>
+  <div class="panel">
+    <div class="menu-item"><div class="item-title">White Lady <span class="item-price">€10,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Long Island <span class="item-price">€10,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Pornstar Martini <span class="item-price">€10,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Mojito <span class="item-price">€10,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Paloma <span class="item-price">€10,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Mexican Mule <span class="item-price">€10,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Espresso Martini <span class="item-price">€10,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Margarita <span class="item-price">€10,00</span></div></div>
+    <div class="menu-item"><div class="item-title">...Surprise <span class="item-price">€10,00</span></div></div>
+  </div>
+
+  <button class="accordion">Aperitivi <span class="arrow">▼</span></button>
+  <div class="panel">
+    <div class="menu-item"><div class="item-title">Spritz <span class="item-price">€6,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Hugo <span class="item-price">€6,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Ciccio Lampone <span class="item-price">€6,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Americano <span class="item-price">€8,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Negroni <span class="item-price">€8,00</span></div></div>
+  </div>
+
+  <button class="accordion">Birre <span class="arrow">▼</span></button>
+  <div class="panel">
+    <div class="menu-item"><div class="item-title">Helles <span class="item-price">S €3,50 / M €6,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Greven <span class="item-price">S €3,50 / M €6,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Weizen <span class="item-price">S €3,50 / M €6,00</span></div></div>
+  </div>
+
+  <button class="accordion">Gin <span class="arrow">▼</span></button>
+  <div class="panel">
+    <div class="menu-item"><div class="item-title">Tanqueray <span class="item-price">€10,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Malfy (Arancia / Limone / Rosa / Classico) <span class="item-price">€10,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Bombay / Clonakilty / Hendrick’s <span class="item-price">€12,00</span></div></div>
+    <div class="menu-item"><div class="item-title">N°3 London Dry / Profumo / Mare / Mare Capri / Elephant <span class="item-price">€15,00</span></div></div>
+  </div>
+
+  <button class="accordion">Soft Drink <span class="arrow">▼</span></button>
+  <div class="panel">
+    <div class="menu-item"><div class="item-title">Crodino, Cedrata, Schweppes Lemon, Tonic, Chinotto, Coca-Cola, Zero, Red Bull, Succo di frutta, Fanta, Thè limone/pesca, Lemonata, Pepsi <span class="item-price">€3,50 - €5,00</span></div></div>
+  </div>
+
+  <button class="accordion">Analcolici <span class="arrow">▼</span></button>
+  <div class="panel">
+    <div class="menu-item"><div class="item-title">Glass Surprise <span class="item-price">€8,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Passione Bubble <span class="item-price">€8,00</span></div></div>
+    <div class="menu-item"><div class="item-title">BlueBanana <span class="item-price">€8,00</span></div></div>
+  </div>
+
+  <h2 class="section-title">☕ Caffetteria</h2>
+  <button class="accordion">Caffè <span class="arrow">▼</span></button>
+  <div class="panel">
+    <div class="menu-item"><div class="item-title">Caffè <span class="item-price">€1,60</span></div></div>
+    <div class="menu-item"><div class="item-title">Cappuccino <span class="item-price">€2,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Cappuccino Decaffeinato <span class="item-price">€2,20</span></div></div>
+    <div class="menu-item"><div class="item-title">Caffè Macchiato <span class="item-price">€1,80</span></div></div>
+    <div class="menu-item"><div class="item-title">Caffè Corretto <span class="item-price">€2,50</span></div></div>
+    <div class="menu-item"><div class="item-title">Decaffeinato <span class="item-price">€1,60</span></div></div>
+    <div class="menu-item"><div class="item-title">Decaffeinato Macchiato <span class="item-price">€1,80</span></div></div>
+    <div class="menu-item"><div class="item-title">Orzo Grande / Piccolo <span class="item-price">€2,00 / €1,80</span></div></div>
+    <div class="menu-item"><div class="item-title">Ginseng Grande / Piccolo <span class="item-price">€2,00 / €1,80</span></div></div>
+    <div class="menu-item"><div class="item-title">Latte Macchiato <span class="item-price">€2,50</span></div></div>
+    <div class="menu-item"><div class="item-title">Caffè Americano <span class="item-price">€1,80</span></div></div>
+    <div class="menu-item"><div class="item-title">Tè Caldo <span class="item-price">€3,00</span></div></div>
+    <div class="menu-item"><div class="item-title">Cioccolata Calda <span class="item-price">€4,00</span></div></div>
+  </div>
+
+  <script>
+    const acc = document.getElementsByClassName("accordion");
+    for (let i = 0; i < acc.length; i++) {
+      acc[i].addEventListener("click", function () {
+        this.classList.toggle("active");
+        const panel = this.nextElementSibling;
+        panel.style.display = (panel.style.display === "block") ? "none" : "block";
+      });
+    }
+  </script>
+</body>
+</html>
